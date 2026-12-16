@@ -1,0 +1,126 @@
+[
+  {
+    "width": 390,
+    "javaScriptEnabled": true,
+    "initial": {
+      "visibleNavLinks": [
+        "#home",
+        "#contact"
+      ],
+      "overflow": 0,
+      "scroll": "auto"
+    },
+    "tabOrder": [
+      "Skip to content",
+      "MAHDIXO.",
+      "Menu",
+      "Home",
+      "About",
+      "Expertise",
+      "Projects",
+      "Experience",
+      "Get in touch",
+      "View Projects",
+      "Download CV",
+      "GitHub",
+      "Email me",
+      "Technical SEO\nSearch & GEO",
+      "Automation\nAI workflows",
+      "Development\nWeb applications",
+      "Bots & APIs\nIntegrations",
+      "View printable résumé",
+      "Visit website for Deev Travel",
+      "Visit website for Golvazhe Saffron",
+      "Open on Telegram — SEO Analytics Bot",
+      "Open on Telegram — Hamso Platform",
+      "Samin Rayaneh Pouyan ",
+      "mahdi.ghaderi.tech@gmail.com ",
+      "GitHub",
+      "Email me",
+      "MAHDIXO.",
+      "Back to top "
+    ],
+    "focusWarnings": []
+  },
+  {
+    "width": 390,
+    "javaScriptEnabled": false,
+    "initial": {
+      "visibleNavLinks": [
+        "#home",
+        "#home",
+        "#about",
+        "#expertise",
+        "#projects",
+        "#experience",
+        "#contact"
+      ],
+      "overflow": 0,
+      "scroll": "auto"
+    }
+  },
+  {
+    "width": 1440,
+    "javaScriptEnabled": true,
+    "initial": {
+      "visibleNavLinks": [
+        "#home",
+        "#home",
+        "#about",
+        "#expertise",
+        "#projects",
+        "#experience",
+        "#contact"
+      ],
+      "overflow": 0,
+      "scroll": "auto"
+    },
+    "tabOrder": [
+      "Skip to content",
+      "MAHDIXO.",
+      "Home",
+      "About",
+      "Expertise",
+      "Projects",
+      "Experience",
+      "Get in touch",
+      "View Projects",
+      "Download CV",
+      "GitHub",
+      "Email me",
+      "Technical SEO\nSearch & GEO",
+      "Automation\nAI workflows",
+      "Development\nWeb applications",
+      "Bots & APIs\nIntegrations",
+      "View printable résumé",
+      "Visit website for Deev Travel",
+      "Visit website for Golvazhe Saffron",
+      "Open on Telegram — SEO Analytics Bot",
+      "Open on Telegram — Hamso Platform",
+      "Samin Rayaneh Pouyan ",
+      "mahdi.ghaderi.tech@gmail.com ",
+      "GitHub",
+      "Email me",
+      "MAHDIXO.",
+      "Back to top "
+    ],
+    "focusWarnings": []
+  },
+  {
+    "width": 1440,
+    "javaScriptEnabled": false,
+    "initial": {
+      "visibleNavLinks": [
+        "#home",
+        "#home",
+        "#about",
+        "#expertise",
+        "#projects",
+        "#experience",
+        "#contact"
+      ],
+      "overflow": 0,
+      "scroll": "auto"
+    }
+  }
+]

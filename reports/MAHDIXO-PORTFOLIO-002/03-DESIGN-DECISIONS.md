@@ -1,0 +1,11 @@
+# Design decisions
+
+The reference places an orange-lit portrait against a near-black field, opposite a two-line headline, rounded actions and a horizontal strip. The live page reconstructs those elements with HTML, CSS and SVG. Compare the [original design](../../Technical%20SEO%20Portfolio%20Hero.png), [desktop](screenshots/after-desktop.png) and [mobile](screenshots/after-mobile.png).
+
+- The name sits above a single H1. Technical SEO occupies the first line. The orange second line completes the role. The smaller supporting line introduces automation and web development. MAHDIXO anchors the header.
+- No standalone portrait existed. The responsive WebP assets use the right-hand region of the supplied 1536 × 1024 PNG, beginning at x 692, y 92 and measuring 844 × 774. CSS masks blend its edges and hide residual lettering at the left edge of the crop. No face synthesis or retouching. The reference and its original statistics are excluded from publishing by the Jekyll configuration.
+- Four linked areas of work replace the mockup’s counters. The navigation uses actual anchors. The primary action uses dark lettering on orange for contrast. The résumé’s controlled CLS result is attached specifically to the storefront.
+- Manrope uses a self-hosted variable Latin font. The stylesheet defines a warm near-black surface, #ff742b accent, muted supporting text, thin keylines, fluid padding, restrained shadows and short color transitions. Reduced motion disables transitions.
+- On narrow screens the portrait follows the actions. The strip becomes two columns, project cards stack, and the navigation opens from an explicit menu button. The no-script layout exposes navigation links. After visual review the tablet composition gained space above the portrait, the introduction was shortened and the edges of the image were blended into a warmer background.
+- The SEO feature spans two rows. Project cards use category icons, descriptions and technologies. There were no approved project screenshots in the repository. TourMaker and MOOZ HQ have private labels. The public Hamso bot replaces the private source destination.
+- The 1200 × 630 share image is a dedicated browser rendering of the name, role, brand and portrait. It is used only in social metadata.

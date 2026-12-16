@@ -1,0 +1,938 @@
+[
+  {
+    "width": 320,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1045,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 4301,
+        "min": 18.396,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 3468,
+        "min": 7.176,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 2069,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1735,
+        "min": 11.366,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1744,
+        "min": 10.719,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1258,
+        "min": 9.987,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 512,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 590,
+        "min": 12.623,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 338,
+        "min": 10.039,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 386,
+        "min": 7.641,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 652,
+        "min": 17.764,
+        "threshold": 4.5
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 432,
+        "min": 9.758,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 524,
+        "min": 17.764,
+        "threshold": 4.5
+      },
+      {
+        "text": "AI workflows",
+        "samples": 405,
+        "min": 9.738,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 608,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Web applications",
+        "samples": 604,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 518,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Integrations",
+        "samples": 421,
+        "min": 9.758,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 360,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1037,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 5231,
+        "min": 18.396,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 4223,
+        "min": 7.176,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 2293,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1694,
+        "min": 11.521,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1972,
+        "min": 10.823,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1042,
+        "min": 10.497,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 528,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 596,
+        "min": 13.07,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 332,
+        "min": 10.48,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 386,
+        "min": 8.209,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 666,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 438,
+        "min": 9.758,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 524,
+        "min": 17.764,
+        "threshold": 4.5
+      },
+      {
+        "text": "AI workflows",
+        "samples": 405,
+        "min": 9.738,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 620,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "Web applications",
+        "samples": 581,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 518,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Integrations",
+        "samples": 421,
+        "min": 9.758,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 390,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1048,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 6071,
+        "min": 18.396,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 4731,
+        "min": 7.176,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 2658,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2231,
+        "min": 11.55,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2098,
+        "min": 11.035,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 431,
+        "min": 11.856,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 598,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 685,
+        "min": 13.377,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 338,
+        "min": 10.885,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 390,
+        "min": 8.69,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 673,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 434,
+        "min": 9.758,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 554,
+        "min": 17.764,
+        "threshold": 4.5
+      },
+      {
+        "text": "AI workflows",
+        "samples": 390,
+        "min": 9.738,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 639,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "Web applications",
+        "samples": 597,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 528,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Integrations",
+        "samples": 420,
+        "min": 9.758,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 412,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1041,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 6779,
+        "min": 18.396,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 5397,
+        "min": 7.176,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 2872,
+        "min": 18.396,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2394,
+        "min": 11.427,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2338,
+        "min": 10.861,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 655,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 744,
+        "min": 14.3,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 332,
+        "min": 11.435,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 386,
+        "min": 9.291,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 739,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 436,
+        "min": 9.758,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 614,
+        "min": 17.764,
+        "threshold": 4.5
+      },
+      {
+        "text": "AI workflows",
+        "samples": 418,
+        "min": 9.738,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 697,
+        "min": 17.827,
+        "threshold": 4.5
+      },
+      {
+        "text": "Web applications",
+        "samples": 587,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 587,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Integrations",
+        "samples": 412,
+        "min": 9.758,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 768,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1065,
+        "min": 18.077,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 7156,
+        "min": 14.054,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 5761,
+        "min": 6.077,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 2678,
+        "min": 12.431,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2209,
+        "min": 8.014,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2100,
+        "min": 8.517,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 432,
+        "min": 11.651,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 648,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 734,
+        "min": 14.991,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 418,
+        "min": 10.968,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 481,
+        "min": 12.235,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 800,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 508,
+        "min": 9.758,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 687,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "AI workflows",
+        "samples": 456,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 781,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "Web applications",
+        "samples": 671,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 651,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "Integrations",
+        "samples": 436,
+        "min": 9.777,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 1024,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1080,
+        "min": 18.309,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 9770,
+        "min": 14.371,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 8035,
+        "min": 6.218,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 2672,
+        "min": 15.207,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2926,
+        "min": 7.865,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 1828,
+        "min": 10.783,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 642,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 718,
+        "min": 16.23,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 412,
+        "min": 11.315,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 479,
+        "min": 12.135,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 1014,
+        "min": 17.801,
+        "threshold": 4.5
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 510,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 860,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "AI workflows",
+        "samples": 451,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 978,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "Web applications",
+        "samples": 689,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 810,
+        "min": 17.836,
+        "threshold": 4.5
+      },
+      {
+        "text": "Integrations",
+        "samples": 470,
+        "min": 9.772,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 1440,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1641,
+        "min": 18.334,
+        "threshold": 3
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 18686,
+        "min": 13.904,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 15133,
+        "min": 6.183,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 4805,
+        "min": 15.277,
+        "threshold": 3
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 3891,
+        "min": 9.535,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2438,
+        "min": 11.238,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 817,
+        "min": 7.051,
+        "threshold": 4.5
+      },
+      {
+        "text": "Download CV",
+        "samples": 940,
+        "min": 16.859,
+        "threshold": 4.5
+      },
+      {
+        "text": "GitHub",
+        "samples": 411,
+        "min": 11.084,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 479,
+        "min": 11.647,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 1403,
+        "min": 17.801,
+        "threshold": 3
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 630,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 1172,
+        "min": 17.827,
+        "threshold": 3
+      },
+      {
+        "text": "AI workflows",
+        "samples": 573,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 1349,
+        "min": 17.827,
+        "threshold": 3
+      },
+      {
+        "text": "Web applications",
+        "samples": 841,
+        "min": 9.772,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 1116,
+        "min": 17.827,
+        "threshold": 3
+      },
+      {
+        "text": "Integrations",
+        "samples": 595,
+        "min": 9.772,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  },
+  {
+    "width": 1920,
+    "results": [
+      {
+        "text": "Mahdi Ghaderi",
+        "samples": 1977,
+        "min": 18.396,
+        "threshold": 3
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 21999,
+        "min": 15.732,
+        "threshold": 3
+      },
+      {
+        "text": "Specialist.",
+        "samples": 17635,
+        "min": 7.013,
+        "threshold": 3
+      },
+      {
+        "text": "Automation Engineer & Web De",
+        "samples": 6128,
+        "min": 17.157,
+        "threshold": 3
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 4829,
+        "min": 10.182,
+        "threshold": 4.5
+      },
+      {
+        "text": "I improve search visibility,",
+        "samples": 2987,
+        "min": 12.082,
+        "threshold": 4.5
+      },
+      {
+        "text": "View Projects",
+        "samples": 1090,
+        "min": 7.051,
+        "threshold": 3
+      },
+      {
+        "text": "Download CV",
+        "samples": 1182,
+        "min": 18.396,
+        "threshold": 3
+      },
+      {
+        "text": "GitHub",
+        "samples": 390,
+        "min": 13.714,
+        "threshold": 4.5
+      },
+      {
+        "text": "Email me",
+        "samples": 479,
+        "min": 13.714,
+        "threshold": 4.5
+      },
+      {
+        "text": "Technical SEO",
+        "samples": 1805,
+        "min": 17.836,
+        "threshold": 3
+      },
+      {
+        "text": "Search & GEO",
+        "samples": 625,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Automation",
+        "samples": 1479,
+        "min": 17.836,
+        "threshold": 3
+      },
+      {
+        "text": "AI workflows",
+        "samples": 559,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Development",
+        "samples": 1680,
+        "min": 17.836,
+        "threshold": 3
+      },
+      {
+        "text": "Web applications",
+        "samples": 840,
+        "min": 9.777,
+        "threshold": 4.5
+      },
+      {
+        "text": "Bots & APIs",
+        "samples": 1459,
+        "min": 17.836,
+        "threshold": 3
+      },
+      {
+        "text": "Integrations",
+        "samples": 585,
+        "min": 9.777,
+        "threshold": 4.5
+      }
+    ],
+    "flags": []
+  }
+]
