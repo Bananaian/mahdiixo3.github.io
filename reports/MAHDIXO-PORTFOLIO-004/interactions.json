@@ -1,0 +1,23 @@
+[
+  "Native until first mouse movement",
+  "Dot and ring active on fine pointer",
+  "Link state",
+  "Image state",
+  "Magnetic CTA",
+  "Magnetic Instagram and tooltip",
+  "Native text cursor",
+  "Mouse text selection",
+  "Eight cards",
+  "Only four public destinations",
+  "Project link cursor in card gutter",
+  "3D tilt",
+  "No view cursor on Private CRM",
+  "SVG dimensions and alt 6",
+  "No view cursor on FVG HTF Bias Strategy",
+  "SVG dimensions and alt 7",
+  "Live reduced motion fallback",
+  "Keyboard restores native cursor",
+  "Coarse pointer fallback above mobile breakpoint",
+  "Touch menu selection",
+  "No desktop interaction exceptions"
+]
