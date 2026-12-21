@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190" role="img" aria-label="HAMSO BOT">
+<rect x=".5" y=".5" width="599" height="189" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="26" y="28" width="3" height="39" rx="1" fill="#ffb184"/>
+<text x="42" y="47" fill="#8b949e" font-family="monospace" font-size="13">PROJECT / 05</text>
+<text x="553" y="46" fill="#ffb184" font-family="monospace" font-size="21">↗</text>
+<text x="26" y="93" fill="#ffb184" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">HAMSO BOT</text>
+<text x="26" y="125" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="18">Events in Telegram</text>
+<text x="26" y="160" fill="#8b949e" font-family="monospace" font-size="13">grammY / Workers / D1</text>
+  <rect x="466" y="52" width="104" height="104" rx="26" fill="#ffb184" fill-opacity=".12"/>
+  <g transform="translate(485 71) scale(2.75)" fill="none" stroke="#ffb184" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" />
+  <path d="M4.474 15h-.197a1 1 0 0 0-.969.753l-1.097 4.35a1.5 1.5 0 0 0 1.444 1.898L20.344 22a1.5 1.5 0 0 0 1.446-1.897l-1.098-4.35a1 1 0 0 0-.969-.753h-.197" />
+  <circle cx="12" cy="8" r="2" />
+</g>
+</svg>

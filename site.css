@@ -1110,7 +1110,7 @@ footer {
 }
 
 @media (min-width: 761px) {
-  .cards .desktop-project {
+  .cards article {
     grid-column: 1 / -1;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1119,9 +1119,9 @@ footer {
   .desktop-project > * {
     grid-column: 1;
   }
-  .cards .desktop-project .project-art {
+  .cards article .project-art {
     grid-column: 2;
-    grid-row: 1 / 6;
+    grid-row: 1 / 7;
     margin: auto 0;
   }
 }

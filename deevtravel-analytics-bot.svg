@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190" role="img" aria-label="DEEV TRAVEL ANALYTICS">
+<rect x=".5" y=".5" width="599" height="189" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="26" y="28" width="3" height="39" rx="1" fill="#bc8cff"/>
+<text x="42" y="47" fill="#8b949e" font-family="monospace" font-size="13">PROJECT / 04</text>
+<text x="553" y="46" fill="#bc8cff" font-family="monospace" font-size="21">↗</text>
+<text x="26" y="93" fill="#bc8cff" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">DEEV TRAVEL ANALYTICS</text>
+<text x="26" y="125" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="18">Reports, delivered.</text>
+<text x="26" y="160" fill="#8b949e" font-family="monospace" font-size="13">GA4 / Search Console / Bing</text>
+  <rect x="466" y="52" width="104" height="104" rx="26" fill="#bc8cff" fill-opacity=".12"/>
+  <g transform="translate(485 71) scale(2.75)" fill="none" stroke="#bc8cff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" />
+</g>
+</svg>
