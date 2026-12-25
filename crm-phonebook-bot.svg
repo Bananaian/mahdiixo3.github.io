@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190" role="img" aria-label="CRM PHONEBOOK">
+<rect x=".5" y=".5" width="599" height="189" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="26" y="28" width="3" height="39" rx="1" fill="#a5d6ff"/>
+<text x="42" y="47" fill="#8b949e" font-family="monospace" font-size="13">PROJECT / 06</text>
+<text x="553" y="46" fill="#a5d6ff" font-family="monospace" font-size="21">↗</text>
+<text x="26" y="93" fill="#a5d6ff" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">CRM PHONEBOOK</text>
+<text x="26" y="125" fill="#c9d1d9" font-family="Segoe UI,Arial,sans-serif" font-size="18">Your contacts, connected.</text>
+<text x="26" y="160" fill="#8b949e" font-family="monospace" font-size="13">Telegram / Workers / D1</text>
+  <rect x="466" y="52" width="104" height="104" rx="26" fill="#a5d6ff" fill-opacity=".12"/>
+  <g transform="translate(485 71) scale(2.75)" fill="none" stroke="#a5d6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 13a3 3 0 1 0-6 0" />
+  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+  <circle cx="12" cy="8" r="2" />
+  </g>
+</svg>
