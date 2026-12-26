@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centralized Network Authentication | Mahdi Ghaderi</title>
+<meta name="description" content="Follow a MikroTik Hotspot login through Windows NPS and Active Directory, with separate evidence for authentication and external connectivity.">
+<link rel="canonical" href="https://mahdixo.cv/lab-02-centralized-authentication.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MAHDIXO">
+<meta property="og:url" content="https://mahdixo.cv/lab-02-centralized-authentication.html">
+<meta property="og:title" content="Centralized Network Authentication | Mahdi Ghaderi">
+<meta property="og:description" content="Follow a MikroTik Hotspot login through Windows NPS and Active Directory, with separate evidence for authentication and external connectivity.">
+<meta property="og:image" content="https://mahdixo.cv/labs/share-02.png">
+<meta property="og:image:alt" content="Authentication architecture">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Centralized Network Authentication | Mahdi Ghaderi">
+<meta name="twitter:description" content="Follow a MikroTik Hotspot login through Windows NPS and Active Directory, with separate evidence for authentication and external connectivity.">
+<meta name="twitter:image" content="https://mahdixo.cv/labs/share-02.png">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="manrope.woff2" crossorigin type="font/woff2">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Centralized Network Authentication","description":"Follow a MikroTik Hotspot login through Windows NPS and Active Directory, with separate evidence for authentication and external connectivity.","inLanguage":"en","mainEntityOfPage":"https://mahdixo.cv/lab-02-centralized-authentication.html","image":"https://mahdixo.cv/labs/share-02.png","author":{"@type":"Person","@id":"https://mahdixo.cv/#person","name":"Mahdi Ghaderi","url":"https://mahdixo.cv/"},"isPartOf":{"@type":"WebSite","@id":"https://mahdixo.cv/#website","url":"https://mahdixo.cv/"},"keywords":["MikroTik RouterOS","Hotspot","Windows Server","NPS","RADIUS","Active Directory"]}</script>
+</head>
+<body class="study">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/#home">MAHDI<span>XO.</span></a>
+        <button type="button"
+          hidden
+          aria-expanded="false"
+          aria-controls="links"
+          aria-label="Menu"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-menu"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+        <div id="links">
+          <a href="/#home">Home</a><a href="/#about">About</a
+          ><a href="/#expertise">Expertise</a><a href="/#projects">Projects</a
+          ><a href="/#experience">Experience</a>
+        </div>
+        <a class="talk" href="/#contact"
+          >Get in touch
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+<main id="main" class="wrap">
+<div class="lab-top">
+<div>
+<a class="series" href="/#network">← Engineering Series / LAB_02</a>
+<h1>Centralized Network <span>Authentication</span></h1>
+<p>I connected a MikroTik Hotspot to Windows NPS, used directory groups in the access policy and checked connectivity after a domain login.</p>
+<ul class="tech"><li>MikroTik RouterOS</li><li>Hotspot</li><li>Windows Server</li><li>NPS</li><li>RADIUS</li><li>Active Directory</li></ul>
+<a class="textlink" href="https://github.com/Bananaian/network-engineering-labs/tree/main/lab-02-centralized-authentication">View on GitHub ↗</a>
+</div>
+<figure>
+<a href="labs/authentication.webp" aria-label="Open full-size diagram of Authentication architecture"><img width="1920" height="1080" fetchpriority="high" src="labs/authentication.webp" alt="Authentication architecture"></a>
+<figcaption><span class="series">Fig. 01 / Authentication architecture</span>The browser reaches the Hotspot through the LAN. The router sends authentication traffic to the Windows Server VM. External traffic takes the WAN path.</figcaption>
+</figure>
+</div>
+<div class="study-body">
+<aside><p class="series">Hands-on engineering lab</p>
+<nav aria-label="Case study"><a href="#architecture">Architecture</a><a href="#implementation">Implementation</a><a href="#troubleshooting">Troubleshooting</a><a href="#validation">Validation</a><a href="#lessons">Lessons learned</a></nav>
+<a href="labs/cover-02.webp">Open lab poster ↗</a></aside>
+<div>
+<section id="architecture"><h2>Architecture</h2><p>Let a user sign in through the Hotspot with an existing domain identity. Evaluate access centrally using group membership, then test whether the signed-in client can reach an external host.</p><p>The router has separate roles for the client LAN, WAN and server connection. A Windows Server virtual machine hosts both the domain controller and Network Policy Server (NPS). MikroTik is the RADIUS client. NPS evaluates policy against Active Directory. The Hotspot enforces the decision.</p><figure>
+<a href="labs/radius-flow.webp" aria-label="Open full-size diagram of RADIUS request flow"><img width="1920" height="1080" loading="lazy" src="labs/radius-flow.webp" alt="RADIUS request flow"></a>
+<figcaption><span class="series">Fig. 02 / RADIUS request flow</span>The successful path maps a browser submission to an Access-Request, directory checks and an Access-Accept. This is a protocol interpretation of the recorded login. No packet trace was supplied.</figcaption>
+</figure></section>
+<section id="implementation"><h2>Implementation</h2><ol><li>Connect the client network and server segment to RouterOS and configure routing between the Hotspot and Windows Server.</li><li>Bind the Hotspot to the client LAN. Enable Use RADIUS on its server profile and select the NPS endpoint for Hotspot requests.</li><li>Register MikroTik as a RADIUS client in NPS. The endpoint and client registration must refer to the same router and server pair.</li><li>Configure a grant policy with a Windows group condition. Check the domain account in Active Directory, sign in through the Hotspot and run a separate external ping.</li></ol><h3>Configuration</h3><p>The report lists two directory groups in the grant rule. Their names are omitted. An eligible identity must match the group condition and satisfy the other policy requirements. A successful login by one account cannot prove access for every domain user.</p><figure>
+<a href="labs/directory.webp" aria-label="Open full-size diagram of Active Directory integration"><img width="1920" height="1080" loading="lazy" src="labs/directory.webp" alt="Active Directory integration"></a>
+<figcaption><span class="series">Fig. 03 / Active Directory integration</span>NPS uses the domain identity and group membership to evaluate the configured grant policy. Both Windows roles run on one VM.</figcaption>
+</figure></section>
+<section id="troubleshooting"><h2>Troubleshooting</h2><h3>Can the router reach NPS?</h3><p>The report records a route between the router and the server. If requests stop arriving, compare the current server address with the RADIUS target and check that NPS recognizes the router as a client.</p><h3>Did the policy apply?</h3><p>For a repeat test, compare the account’s effective group membership with the configured rule and inspect the NPS decision record. The original evidence has no per-request event record identifying the matched group.</p><h3>What did the ping prove?</h3><p>The capture includes timeouts as well as replies. An external reply establishes reachability at that moment. It does not show uninterrupted service or identify which policy granted access.</p></section>
+<section id="validation"><h2>Validation results</h2><p>The six-page MikroTik and Windows Server report documents the VM layout, Hotspot profile, NPS registration, policy, directory and external ping. The successful login is attributed to the author’s test narrative.</p>
+<dl><dt>Hotspot configuration <span>Recorded</span></dt><dd>The client LAN ran the Hotspot and its server profile had RADIUS enabled.</dd><dt>Directory policy <span>Recorded</span></dt><dd>The NPS client registration and grant rule were documented alongside the directory account. The specific matching group was not captured in a decision log.</dd><dt>Domain sign-in <span>Reported pass</span></dt><dd>The project report records a successful login through the Hotspot using a domain account. No raw RADIUS exchange was preserved.</dd><dt>External ping <span>Replies observed</span></dt><dd>The client received external ICMP replies after login. The same capture includes timeouts. No loss rate was calculated.</dd><dt>Outside-group sign-in <span>Untested</span></dt><dd>The source provides no controlled rejection test.</dd></dl>
+<figure>
+<a href="labs/access-decision.webp" aria-label="Open full-size diagram of Access decision"><img width="1920" height="1080" loading="lazy" src="labs/access-decision.webp" alt="Access decision"></a>
+<figcaption><span class="series">Fig. 04 / Access decision</span>The tested domain login succeeded. A user outside the configured groups would fail this group condition. The final outcome also depends on other policies and was not tested.</figcaption>
+</figure>
+<h3>Known issues</h3><p>The report identifies no unresolved login failure. It leaves two validation gaps. A repeat run should compare two ordinary test accounts with different group memberships and preserve sanitized NPS decisions. The external ping timeouts also remain unexplained.</p></section>
+<section id="lessons"><h2>Lessons learned</h2><p>A working login and a working network path answer different questions. Documenting them separately avoids treating a ping as proof of group enforcement. A dedicated least-privilege group would make a future policy test easier to interpret.</p><a class="textlink" href="https://github.com/Bananaian/network-engineering-labs/blob/main/lab-02-centralized-authentication/validation.md">Read the validation record ↗</a></section>
+<a class="next-lab" href="lab-01-enterprise-network.html">LAB_01 · Enterprise Network Infrastructure →</a>
+</div></div></main>
+<footer class="wrap"><a href="/#network">← All labs</a><a href="/#contact">Contact Mahdi ↗</a></footer>
+</body></html>

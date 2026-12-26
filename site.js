@@ -24,7 +24,7 @@ document.addEventListener("keydown", (event) => {
 });
 function current() {
   for (const link of links.querySelectorAll("a")) {
-    if (link.hash === (location.hash || "#home"))
+    if (link.pathname === location.pathname && link.hash === (location.hash || "#home"))
       link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
   }

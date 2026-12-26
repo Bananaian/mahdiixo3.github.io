@@ -1125,3 +1125,270 @@ footer {
     margin: auto 0;
   }
 }
+
+/* Engineering series */
+@font-face {
+  font-family: "Geist Mono";
+  src: url(labs/geist-mono.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+.series,
+.study dt span {
+  font:
+    500 14px/1.6 "Geist Mono",
+    monospace;
+  color: #ff940f;
+}
+#network .series {
+  margin: 0 0 12px;
+}
+#network h2 {
+  margin-bottom: 12px;
+}
+#network .lab-intro {
+  margin: 0 0 32px;
+}
+#projects a[href="#network"] {
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.cards.lab-list article {
+  display: flex;
+  grid-column: auto;
+  align-items: stretch;
+  padding: 0;
+}
+.poster {
+  display: block;
+  border-radius: var(--radius) var(--radius) 0 0;
+  overflow: hidden;
+  background: #0a0a0d;
+}
+.poster img,
+.study figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.lab-copy {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.lab-copy h3 {
+  margin: 8px 0;
+}
+.lab-copy p {
+  font-size: 16px;
+}
+.tech,
+.lab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tech li {
+  padding: 4px 8px;
+  font-size: 14px;
+  line-height: 1.55;
+  border: 1px solid #49433f;
+  border-radius: 6px;
+  color: #ded9d4;
+}
+.lab-actions {
+  padding-top: 16px;
+  margin-top: auto;
+  gap: 4px 20px;
+}
+.lab-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 15px;
+}
+.lab-actions .textlink::after {
+  display: none;
+}
+@media (min-width: 1151px) {
+  .cards.lab-list {
+    grid-template-columns: 1fr;
+  }
+  .cards.lab-list article {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    align-items: center;
+  }
+  .poster {
+    border-radius: var(--radius) 0 0 var(--radius);
+  }
+  .lab-copy {
+    padding: 32px 48px;
+  }
+  .lab-copy h3 {
+    font-size: clamp(28px, 2.4vw, 36px);
+  }
+  .lab-copy p {
+    font-size: 18px;
+  }
+}
+.study header {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+.lab-top,
+.study-body {
+  display: grid;
+  gap: 5%;
+  align-items: center;
+}
+.lab-top {
+  grid-template-columns: 43% 52%;
+  padding: 64px 0;
+  border-bottom: 1px solid var(--line);
+}
+.study h1 {
+  font-size: clamp(36px, 4.6vw, 76px);
+  margin: 24px 0;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+.study h1 span {
+  display: block;
+  color: #ff930d;
+}
+.study .tech {
+  margin: 20px 0;
+}
+.study figure {
+  margin: 32px auto;
+}
+.study .lab-top figure {
+  margin: 0;
+}
+.study figure a {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.study figure a:hover {
+  border-color: var(--accent);
+}
+.study figcaption {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.study figcaption .series {
+  display: block;
+  margin-bottom: 4px;
+}
+.study-body {
+  grid-template-columns: 26% minmax(0, 1fr);
+  align-items: start;
+  max-width: 1160px;
+  margin: auto;
+}
+.study aside {
+  position: sticky;
+  top: 24px;
+  padding-top: 48px;
+  font-size: 16px;
+}
+.study aside nav {
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  margin: 16px 0;
+}
+.study aside a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.study section {
+  padding: 48px 0;
+}
+.study h2 {
+  font-size: clamp(32px, 3vw, 44px);
+  margin-bottom: 24px;
+}
+.study h3 {
+  font-size: 24px;
+  margin-top: 32px;
+}
+.study li:not(.tech li) {
+  margin: 12px 0;
+  color: var(--muted);
+}
+.study dt {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+.study dd {
+  margin-top: 8px;
+}
+.next-lab {
+  display: block;
+  padding: 36px 0;
+  font-weight: 700;
+  color: var(--accent);
+}
+@media (max-width: 950px) {
+  .lab-top,
+  .study-body {
+    display: block;
+  }
+  .study .lab-top figure {
+    margin-top: 24px;
+  }
+  .lab-top {
+    padding: 32px 0;
+  }
+  .study h1 {
+    font-size: clamp(28px, 7.3vw, 56px);
+  }
+  .study aside {
+    position: static;
+    padding-top: 24px;
+  }
+  .study aside nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0 20px;
+    margin: 8px 0;
+  }
+  .study section {
+    padding: 32px 0;
+  }
+  .study {
+    font-size: 16px;
+  }
+}
+@media (max-width: 420px) {
+  #network h2 {
+    font-size: 30px;
+  }
+  .lab-copy {
+    padding: 20px;
+  }
+  .lab-copy h3 {
+    font-size: 22px;
+  }
+  .study .series {
+    font-size: 13px;
+  }
+}
